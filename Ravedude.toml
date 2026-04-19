@@ -1,0 +1,4 @@
+[general]
+port = "/dev/ttyACM0"
+board = "uno"
+output-mode = "ascii"
